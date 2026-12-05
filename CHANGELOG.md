@@ -1,3 +1,8 @@
+# Version 2.3.0
+
+- Bump MSRV to 1.85. (#53)
+- Update to `windows-sys` v0.101. (#60)
+
 # Version 2.2.0
 
 - Bump MSRV to 1.71. (#50)
